@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    background: url(../resources/fond.png);
+    height: 200vh;
+    background-size: contain;
+}
+
+/*titres*/
+h1{
+    background-color:rgba(141, 139, 137, 0.8);
+    font-family: "Black Ops One", system-ui;
+    
+}
+
+
+/* tableau*/
+table{
+    margin: auto;
+    border-collapse: collapse;
+    width: 1420px;
+    height:700px;
+    background-color:rgba(141, 139, 137, 0.8);
+}
+
+.modal-orvelay {
+   position: relative;
+   bottom:500px;
+   left:200px;
+}
+
+
+.p{
+    text-align: center;
+    color:black;
+}
+/* 
+table input,label{
+    margin: auto !important;
+} */
+
